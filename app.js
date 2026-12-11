@@ -52,6 +52,11 @@
           d.innerHTML = '<span>' + s[0] + '</span><span>' + s[1] + '</span>';
           sz.appendChild(d);
         });
+        /* WhatsApp do produto: mensagem já pronta com o nome do doce */
+        var waBtn = document.getElementById('m-wa');
+        if(waBtn){
+          waBtn.href = 'https://wa.me/5564992025064?text=' + encodeURIComponent('Olá! Vim pelo site da Lissiê e quero encomendar: ' + p.name + '.');
+        }
         modal.hidden = false; modal.classList.add('open');
         document.body.style.overflow = 'hidden';
       }
