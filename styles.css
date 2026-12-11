@@ -73,6 +73,7 @@
       .btn-wine{background:var(--wine); color:#fff}
       @media (prefers-color-scheme: dark){ .btn-wine{color:#241016} }
       .btn-outline{background:var(--surface); color:var(--wine); border-color:var(--wine)}
+      .btn-whats{background:#128c7e; color:#fff}
 
       .strip{background:var(--wine); color:#fbeed9}
       .strip-in{display:flex; gap:6px 10px; justify-content:center; flex-wrap:wrap; padding:11px 18px; max-width:1080px; margin:0 auto}
