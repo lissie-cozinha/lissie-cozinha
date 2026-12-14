@@ -1,8 +1,8 @@
       :root{
-        --bg:#fdf8ef; --bg-soft:#f7ecd9; --surface:#ffffff; --surface-2:#fdf3e3;
-        --ink:#33231d; --ink-soft:#6d5a4e; --line:#e8d9c3;
-        --wine:#7c1d2c; --wine-deep:#5e1421; --wine-soft:#f6e3e1;
-        --gold:#b8862b; --gold-soft:#f3e5c8;
+        --bg:#f7f0e3; --bg-soft:#efe4d0; --surface:#ffffff; --surface-2:#f7f0e3;
+        --ink:#4a3428; --ink-soft:#6d5a4e; --line:#e8d9c3;
+        --wine:#6e1a26; --wine-deep:#52131c; --wine-soft:#f6e3e1;
+        --gold:#b08d4a; --gold-soft:#f3e5c8;
         --sky:#dceef4; --sky-deep:#9fc6d4;
         --pine:#33543f; --pine-soft:#e2eee4;
         --red:#c22633;
